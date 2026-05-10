@@ -1,0 +1,2 @@
+This is a test file about AI agents and MCP protocol.
+MCP stands for Model Context Protocol and provides standardized access to external systems.
